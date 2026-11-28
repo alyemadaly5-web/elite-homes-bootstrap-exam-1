@@ -1,0 +1,1397 @@
+/* Navbar */
+.navbar-brand {
+        font-family: EXO, sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 32px;
+        color: #1d293d;
+}
+
+.navbar-nav .nav-link.active {
+        position: relative;
+        color: #7f41ef;
+}
+
+.navbar-nav .nav-link.active::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 2px;
+        background-color: #7f41ef;
+        bottom: -2px;
+        left: 0;
+}
+
+.navbar-nav .nav-link::after {
+        content: "";
+        position: absolute;
+        height: 2px;
+        background-color: #7f41ef;
+        width: 0;
+        bottom: -2px;
+        left: 0;
+        transition: all 0.3s ease-in;
+}
+
+
+.navbar-nav .nav-link {
+        position: relative;
+        transition: 0.2s;
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+
+}
+
+.navbar-nav .nav-link:hover {
+        color: #7f41ef;
+}
+
+.navbar-nav .nav-link:hover::after {
+        width: 100%;
+
+}
+
+.navbar-nav .content h2 {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 28px;
+        color: #101828;
+}
+
+.properties-dropdown {
+        position: static;
+}
+
+.properties-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        padding: 30px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.3s;
+        z-index: 1000;
+}
+
+.properties-dropdown:hover .properties-menu {
+        visibility: visible;
+        opacity: 1;
+}
+
+.featured-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px;
+}
+
+.featured-item img {
+        width: 80px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 8px;
+}
+
+.featured-item h6 {
+        margin: 0 0 8px;
+        font-size: 15px;
+}
+
+.featured-item p {
+        font-size: 12px;
+        color: #777;
+        margin: 0;
+}
+
+.properties-content {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        max-width: 1200px;
+        margin: auto;
+}
+
+.properties-section h5 {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 28px;
+        color: #101828;
+}
+
+.properties-section i {
+        color: #99A1AF;
+}
+
+.properties-section a {
+        display: block;
+        text-decoration: none;
+        color: #666;
+        padding: 10px 0;
+        transition: 0.3s;
+}
+
+.properties-section a:hover {
+        color: #7F22FE;
+}
+
+.properties-section a span {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #ddd6ff;
+        margin-top: 5px;
+}
+
+.properties-section .img-popular {
+        position: relative;
+        transition: all 0.2s ease-in;
+}
+
+.properties-section .img-popular::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(94, 31, 131, 0.5);
+        border-radius: 10px;
+}
+
+.properties-section .img-popular img {
+        width: 290px;
+        border-radius: 10px;
+        height: 80px;
+}
+
+
+.properties-section .content-popular {
+        position: absolute;
+        top: 6px;
+        left: 5px;
+        z-index: 1000000;
+}
+
+.properties-section .content-popular p {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 28px;
+        color: #fff;
+}
+
+.properties-section .content-popular span {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #ddd6ff;
+}
+
+
+
+
+.resource-item {
+        border: #787a7c62 1px solid;
+        border-radius: 16px;
+        padding: 20px;
+}
+.resource-item .ia{
+        transition: all 0.2s ease-in;
+}
+
+
+.resource-item h6 {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 28px;
+        color: black;
+}
+
+.resource-item p {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #4a5565;
+}
+
+.resource-item .a1 {
+        text-decoration: none;
+        color: #7F22FE;
+}
+
+.resource-item .i1 {
+        color: #7F22FE;
+        font-size: 20px;
+}
+
+.resource-item .a2 {
+        text-decoration: none;
+        color: #00A63E;
+}
+
+.resource-item .i2 {
+        color: #00A63E;
+        font-size: 20px;
+}
+
+.resource-item:hover .ia {
+        transform: translate(5px, 0);
+}
+
+
+
+
+
+
+
+/* section Home */
+.home {
+        background-image: linear-gradient(rgba(94, 31, 131, 0.8), rgba(94, 31, 131, 0.8)), url("../Photos/hero-bg-img.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+}
+
+.home .container {
+        width: 55%;
+        text-align: center;
+}
+
+.home .container h1 {
+        font-family: EXO, sans-serif;
+        font-size: 60px;
+        font-weight: 700;
+        line-height: 75px;
+        color: #fff;
+}
+
+.home .container p {
+        font-family: EXO, sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 33px;
+        color: #e5e7eb;
+}
+
+.home .container .form .px {
+        padding-inline: 100px;
+}
+
+.home .container .form .m {
+        border: 3px #E8EAED solid;
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #4f4f4f;
+        padding: 10px 100px;
+}
+
+.home .container .form .m:hover {
+        border: #7f41ef 3px solid;
+}
+
+.select {
+        background-image: none;
+}
+
+.home .container .form .q {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 28px;
+        color: #fff;
+}
+
+.home .container .form .btn-color {
+        background-image: linear-gradient(to right, #8222FE, #6c05b1d9);
+        transition: all .2s ease-in;
+}
+
+.home .container .form .btn-color:hover {
+        background-color: #8100DB;
+}
+
+.home .container .font-d1 {
+        font-family: EXO, sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 36px;
+        color: #fff;
+}
+
+.home .container .font2-d1 {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #ddd6ff;
+}
+
+/* Section Properties */
+.container .head-section {
+        width: 80%;
+        margin: auto;
+}
+
+.properties .container {
+        background-color: #F9FAFB;
+}
+
+.container .head-section h2 {
+        font-family: EXO, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 16px;
+        letter-spacing: 0.6px;
+        color: #7008e7;
+        background-color: #FAF5FF;
+        padding: 10px 24px;
+        border: #DDD6FF 2px solid;
+        border-radius: 16px;
+        margin-inline: 10px;
+}
+
+.container .head-section .porder-l {
+        border: 1px solid #8A2EFF;
+        width: 60px;
+        border-radius: 60px;
+}
+
+.container .head-section .porder-r {
+        border: 1px solid #8A2EFF;
+        width: 60px;
+}
+
+.container .head-section .gradient {
+        font-family: EXO, sans-serif;
+        font-size: 48px;
+        font-weight: 900;
+        line-height: 48px;
+        background: linear-gradient(to right, #9413FA 60%, yellow);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+}
+
+.container .head-section p {
+        font-family: EXO, sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 28px;
+        color: #4a5565;
+}
+
+.container .body-section .card {
+        box-shadow: 0 10px 50px rgba(0, 0, 0, 0.08);
+        border: none;
+        border-radius: 35px;
+        overflow-x: hidden;
+        overflow-y: hidden;
+}
+
+.container .body-section h5 {
+        font-family: EXO, sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 36px;
+        color: #7f22fe;
+}
+
+.container .body-section .title-p {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #6a7282;
+}
+
+.container .body-section p {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 24px;
+        color: #4a5565;
+}
+
+.container .body-section .finish-card img {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+}
+
+.container .body-section .btn-color {
+        background-color: #EDE9FE;
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        color: #7f22fe;
+        border-radius: 16px;
+        padding: 10px 20px;
+}
+
+.container .body-section .container-img p {
+        background-color: #7008e7;
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        color: #fff;
+        padding: 8px 16px;
+        border-radius: 20px;
+}
+
+.container .body-section .container-img .p2 {
+        background-color: #00A63E;
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        color: #fff;
+        padding: 8px 16px;
+        border-radius: 20px;
+}
+
+.container .body-section .container-img .p3 {
+        background-color: #E17100;
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        color: #fff;
+        padding: 8px 16px;
+        border-radius: 20px;
+}
+
+.container .body-section .container-img i {
+        color: #4A5565;
+        font-size: 25px;
+}
+
+.container .body-section .container-img i:hover {
+        color: red;
+}
+
+.container .body-section .finish-container .x {
+        background-color: #052C36;
+        padding: 10px;
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #fff;
+        border-radius: 16px;
+}
+
+.container .body-section .bn-color {
+        padding: 10px 24px;
+        background-image: linear-gradient(to right, #8222FE, #6c05b1d9);
+}
+
+.container .body-section .bn-color:hover {
+        background-color: #8100DB;
+}
+
+.container .body-section .co-1 {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: #fff;
+}
+
+.img2 {
+        transition: 0.2s;
+}
+
+.container .body-section .card:hover .img2 {
+        transform: scale(1.05);
+}
+
+/* Section Servies */
+.Services .container {
+        max-width: 1320px;
+}
+
+.Services .body-section {
+        width: 100%;
+        max-width: 1140px;
+}
+
+.Services .body-section .nav {
+        justify-content: center;
+        flex-wrap: wrap;
+}
+
+.Services .container .body-section .a-color {
+        color: #4A5565;
+}
+
+.Services .container .body-section .nav-item {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: #4a5565;
+}
+
+.Services .container .body-section h2 {
+        font-family: EXO, sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 36px;
+        color: #101828;
+}
+
+.Services .container .body-section .p-up {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 28px;
+        color: #4a5565;
+}
+
+.Services .container .body-section .tabs i {
+        color: #7f22fe;
+}
+
+.Services .container .body-section .le {
+        background-color: #EDE9FE;
+        padding: 10px;
+        border-radius: 6px;
+        /* اختياري: لتنعيم الحواف */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 50px;
+
+}
+
+.Services .container .body-section .ri .color {
+        font-family: EXO, sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 28px;
+        color: #101828;
+}
+
+.Services .container .body-section .ri p {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #4a5565;
+}
+
+.Services .container .body-section .btn-color {
+        background-color: #7008E7;
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: #fff;
+        padding: 14px 24px;
+        border-radius: 16px;
+}
+
+.Services .img-box {
+        position: relative;
+        border-radius: 12px;
+}
+
+.Services .img-box img {
+        width: 90%;
+        height: auto;
+        margin-left: 50px;
+        border-radius: 20px;
+}
+
+.Services .img-box .content-img {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        background-color: rgba(255, 255, 255, 0.92);
+        padding: 12px 18px;
+        border-radius: 10px;
+        box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2);
+        transform: translate(-15px, 45px);
+}
+
+.Services .img-box .content-img p {
+        margin: 0;
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #4a5565;
+}
+
+.Services .img-box .content-img span {
+        font-family: EXO, sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 32px;
+        color: #7f22fe;
+}
+
+#Selling .co-1 .le i {
+
+        color: #16A34A;
+        padding: 10px;
+        border-radius: 8px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+}
+
+
+#Selling .btn-color {
+        background-color: #16A34A;
+        color: #FFFFFF;
+        border: none;
+        padding: 10px 22px;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: 0.25s ease;
+}
+
+#Selling .btn-color:hover,
+#Selling .btn-color:focus {
+        background-color: #15803D;
+        color: #FFFFFF;
+}
+
+
+#Selling .content-img span {
+        color: #16A34A;
+}
+
+#Investing .co-1 .le i {
+        color: #D08700;
+        padding: 10px;
+        border-radius: 8px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+}
+
+
+#Investing .btn.btn-color {
+        background-color: #D08700;
+        color: #FFFFFF;
+        border: none;
+        padding: 10px 22px;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: all 0.25s ease;
+}
+
+#Investing .btn.btn-color:hover {
+        background-color: #B45309;
+        color: #FFFFFF;
+}
+
+
+#Investing .content-img span {
+        color: #D08700;
+}
+
+#Commercial .co-1 .le i {
+        color: #432DD7;
+        padding: 10px;
+        border-radius: 8px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+}
+
+
+#Commercial .btn.btn-color {
+        background-color: #432DD7;
+        color: #FFFFFF;
+        border: none;
+        padding: 10px 22px;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: all 0.25s ease;
+}
+
+#Commercial .btn.btn-color:hover,
+#Commercial .btn.btn-color:focus {
+        background-color: #372AAC;
+        color: #FFFFFF;
+}
+
+
+#Commercial .content-img span {
+        color: #432DD7;
+}
+
+/* Section Testimonials */
+
+.Testimonials {
+        background-color: #58168C;
+}
+
+.Testimonials .container .porder-l {
+        border: #D08700 1px solid;
+}
+
+.Testimonials .container .porder-r {
+        border: #D08700 1px solid;
+}
+
+.Testimonials .container .text-col {
+        font-family: EXO, sans-serif;
+        font-size: 48px;
+        font-weight: 900;
+        line-height: 48px;
+        color: #fff;
+}
+
+.Testimonials .container .text-c {
+        font-family: EXO, sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 28px;
+        color: #ddd6ff;
+}
+
+.Testimonials .container {
+        width: 80%;
+}
+
+.carusal {
+        padding: 56px 16px;
+}
+
+.carusal .testimonial-card {
+        background-color: #FFFFFF;
+        max-width: 850px;
+        padding: 36px 42px;
+        border-radius: 16px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.8);
+}
+
+.carusal .head .text-color {
+        color: #F59E0B;
+        font-size: 20px;
+}
+
+.carusal .head p {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 24px;
+        color: #4a5565;
+}
+
+.carusal .quote-text {
+        font-family: EXO, sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 33px;
+        color: #364153;
+}
+
+.carusal .author-img {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        object-fit: cover;
+}
+
+.carusal .author-name {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 28px;
+        color: #101828;
+}
+
+.carusal .author-role {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #4a5565;
+}
+
+
+.carusal .custom-arrow {
+        width: 44px;
+        height: 44px;
+        top: 50%;
+        transform: translateY(-50%);
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.16);
+}
+
+.carusal .custom-indicators {
+        position: static;
+        margin-top: 24px;
+        margin-bottom: 0;
+        gap: 8px;
+}
+
+.carusal .custom-indicators .active {
+        background-color: #FFFFFF;
+}
+
+/* Section FAQ */
+
+.FAQ {
+        background-color: #F9FAFB;
+}
+
+.FAQ .container {
+        width: 80%;
+        margin: auto;
+}
+
+.FAQ .container .gradient {
+        background-image: linear-gradient(to right, #7819F4 70%, #910FF7);
+}
+
+.According .accordion {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+}
+
+.According .accordion-item {
+        border: none;
+        border-radius: 16px;
+        background-color: #F7F8FA;
+        margin-bottom: 16px;
+        box-shadow: 0 10px 18px rgba(0, 0, 0, 0.08);
+}
+
+
+.According .accordion-button {
+        background-color: #ffffff;
+        font-family: EXO, sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 28px;
+        color: #101828;
+        padding: 25px 30px;
+        box-shadow: none;
+        border-radius: 16px;
+        transition: 0.3s;
+}
+
+.According .accordion-button:hover {
+        background-color: #F9FAFB;
+}
+
+.According .accordion-body {
+        background-color: #FFFFFF;
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 26px;
+        color: #4a5565;
+        padding: 16px 24px 20px;
+        border-top: 1px solid #EEF0F3;
+}
+
+/* Section Contact */
+
+
+
+.Contact .container .head-section h2 {
+        background-color: #FFFFFF;
+}
+
+.Contact .container .head-section .gradient {
+        background-image: linear-gradient(to right, #8121FD 60%, #F59615);
+}
+
+.Contact .container .body-section .content {
+        border: 2px solid #ECEEF2;
+        border-radius: 20px;
+        padding: 24px 20px;
+        background-color: #FFFFFF;
+        transition: 0.3s;
+}
+
+.Contact .container .body-section .content:hover {
+        border: #7008E7 2px solid;
+        transform: translate(0, -10px);
+}
+
+
+.Contact .container .body-section .p2:hover {
+        border: #F4A8FF 2px solid;
+        transform: translate(0, -10px);
+}
+
+.Contact .container .body-section .p3:hover {
+        border: blue 2px solid;
+        transform: translate(0, -10px);
+}
+
+
+.Contact .container .body-section .content:hover i {
+        transform: scale(1.1);
+}
+
+
+
+.Contact .container .body-section i {
+        background-image: linear-gradient(to bottom right, #8C4DFF, #7008e7);
+        color: #FFFFFF;
+        width: 65px;
+        height: 65px;
+        border-radius: 20px;
+        font-size: 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: 0.3s;
+}
+
+.Contact .container .body-section h2 {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 28px;
+        color: #101828;
+}
+
+.Contact .container .body-section p {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #4a5565;
+}
+
+.Contact .container .body-section .a1 {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: #7008e7;
+}
+
+.Contact .container .body-section .s2 {
+        background-image: linear-gradient(to bottom right, #A940FF, #9B1BFC);
+}
+
+.Contact .container .body-section .a2 {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: #8200db;
+}
+
+.Contact .container .body-section .s3 {
+        background-image: linear-gradient(to bottom right, #E44FE2, #FA9431);
+}
+
+.Contact .container .body-section .a3 {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: #E60076;
+}
+
+.Contact .container .body-section .s4 {
+        background-image: linear-gradient(to bottom right, #5E5AFF, blue);
+}
+
+.Contact .container .body-section .a4 {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: blue;
+}
+
+.Contact .container .body-section .content-A {
+        color: #101828;
+        background-color: #F5F6F8;
+        padding: 40px;
+        border-radius: 16px;
+}
+
+.Contact .container .body-section .content-A h2 {
+        font-family: EXO, sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 32px;
+        color: #101828;
+}
+
+.container .body-section .c-1p i {
+        background-image: linear-gradient(#FFFFFF);
+        color: #7F22FE;
+        padding: 10px;
+        font-size: 20px;
+        width: 48px;
+        height: 48px;
+}
+
+.container .body-section .content-1p h3 {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: #101828;
+}
+
+.container .body-section .content-1p p {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #4a5565;
+}
+
+.container .body-section .c-1p .k1 {
+        color: #9810FA;
+}
+
+.container .body-section .c-1p .k2 {
+        color: #E60076;
+}
+
+.container .body-section .c-1p .k3 {
+        color: #4F39F6;
+}
+
+.container .body-section .content-B {
+        background-image: linear-gradient(to bottom, #891DFC, #9811FB);
+        padding: 30px;
+        border-radius: 20px;
+}
+
+.container .body-section .content-B h3 {
+        font-family: EXO, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 28px;
+        color: #fff;
+}
+
+.container .body-section .content-B p {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #ede9fe;
+}
+
+.container .body-section .content-B i {
+        background-image: linear-gradient(to bottom right, #A14AFD);
+        font-size: 20px;
+        padding: 15px;
+        width: 48px;
+        height: 48px;
+        border-radius: 16px;
+        transition: 0.3s;
+}
+
+a {
+        text-decoration: none;
+}
+
+.container .body-section .content-B i:hover {
+        background-image: linear-gradient(#B25CFC);
+        transform: scale(1.2);
+}
+
+
+
+.alo .content-A {
+        background-color: #F4F5F7;
+        border-radius: 16px;
+        padding: 28px;
+}
+
+.alo .content-A h2 {
+        font-size: 22px;
+        font-weight: 700;
+        color: #111827;
+}
+
+.alo .c-1p i {
+        width: 50px;
+        height: 48px;
+        border-radius: 12px;
+        background-color: #EDE9FE;
+        color: #7008E7;
+        font-size: 16px;
+}
+
+.alo .c-1p i.k1 {
+        background-color: #F3E8FF;
+        color: #7008E7;
+}
+
+.alo .c-1p i.k2 {
+        background-color: #FCE7F3;
+        color: #DB2777;
+}
+
+.alo .c-1p i.k3 {
+        background-color: #EDE9FE;
+        color: #5B21B6;
+}
+
+.alo .content-1p h3 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #111827;
+}
+
+.alo .content-1p p {
+        font-size: 13px;
+        color: #4B5563;
+        line-height: 1.5;
+        margin-bottom: 0;
+}
+
+.alo .content-B {
+        background: linear-gradient(to bottom right, #7008E7 0%, #8B1DF8 100%);
+        border-radius: 16px;
+        padding: 26px;
+        color: #FFFFFF;
+}
+
+.alo .content-B h3 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 6px;
+}
+
+.alo .content-B p {
+        font-size: 13.5px;
+        color: rgba(255, 255, 255, 0.88);
+}
+
+.alo .content-B a {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background-color: rgba(255, 255, 255, 0.18);
+        color: #FFFFFF;
+        text-decoration: none;
+        transition: all 0.2s ease;
+}
+
+.alo .content-B a:hover {
+        background-color: rgba(255, 255, 255, 0.3);
+        transform: scale(1.01);
+}
+
+.alo form {
+        background-color: #FFFFFF;
+        border: 1px solid #ECEEF2;
+        border-radius: 16px;
+        padding: 32px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
+}
+
+.Contact .container .body-section h2 {
+        font-family: EXO, sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 36px;
+        color: #101828;
+        margin-bottom: 6px;
+}
+
+.Contact .container .body-section .aa {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #4a5565;
+}
+
+.Contact .container .body-section p {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #FFFFFF;
+}
+
+.Contact .container .body-section label {
+
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 20px;
+        color: #364153;
+        margin-bottom: 6px;
+}
+
+.alo form label span {
+        color: #DC2626;
+}
+
+/*  selected most values the same properties */
+.Contact .container .body-section form input[type="text"],
+.Contact .container .body-section form input[type="email"],
+.Contact .container .body-section form input[type="tel"],
+.Contact .container .body-section form select,
+.Contact .container .body-section form textarea {
+        width: 100%;
+        border: 1px solid #E5E7EB;
+        border-radius: 10px;
+        padding: 11px 14px;
+        font-size: 14px;
+        color: #111827;
+        background-color: #F9FAFB;
+        outline: none;
+        transition: all 0.2s ease;
+}
+
+.Contact .container .body-section form input:focus,
+.Contact .container .body-section form select:focus,
+.Contact .container .body-section form textarea:focus {
+        border-color: #7008E7;
+        box-shadow: 0 0 0 3px rgba(112, 8, 231, 0.12);
+}
+
+.Contact .container .body-section form .input-5 {
+        background-color: #F5F3FF;
+        border-radius: 10px;
+        padding: 12px 20px;
+        margin-bottom: 5px;
+}
+
+.Contact .container .body-section form .input-5 label {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #364153;
+        cursor: pointer;
+}
+
+.Contact .container .body-section .lo {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #4a5565;
+}
+
+
+.Contact .container .body-section .ls {
+        background-image: linear-gradient(to right, #8021FE, #9811FA);
+        width: 100%;
+        margin: 25px auto;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+}
+
+.Contact .container .body-section .ls:hover {
+        transform: translate(0, -10px);
+}
+
+.Contact .container .body-section .ls .btn {
+        font-family: EXO, sans-serif;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 28px;
+        color: #fff;
+}
+
+.Contact .container .body-section .ls i {
+        background-image: linear-gradient(transparent);
+        font-size: 30px;
+
+}
+
+.Contact .container .body-section .ls2 {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #6a7282;
+        text-align: center;
+}
+
+/* footer */
+
+.footer {
+        background-image: linear-gradient(to right, #4D1699, #59178C);
+}
+
+.footer .container {
+        width: 80%;
+        margin: auto;
+}
+
+.footer .container h2 {
+        font-family: EXO, sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 32px;
+        color: #fff;
+}
+
+.footer .container p {
+        font-family: EXO, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #ddd6ff;
+}
+
+.footer .container a {
+        color: white;
+
+}
+
+.footer .container a i {
+        background-color: #682F9A;
+        width: 40px;
+        height: 40px;
+        padding: 15px;
+        border-radius: 10px;
+        font-size: 15px;
+        transition: all 0.2s ease;
+}
+
+.footer .container a i:hover {
+        background-color: #7F22FE;
+        transform: scale(1.1);
+}
+
+.footer .container .hr {
+        border-bottom: 2px solid #5F2396;
+}
+
+.footer .container .finish-task {
+        font-family: EXO, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #c4b4ff;
+        text-align: center;
+}
+
+.footer .container .finish-task i {
+        color: #FF6467;
+}
